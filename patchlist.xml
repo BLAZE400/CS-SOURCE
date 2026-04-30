@@ -228,9 +228,6 @@
 	<archive filename="cstrike\custom\!\materials\console\startup_loading.vtf" checksum="F697D12D" original="4E98A1DB" size="11088"/>
 	<archive filename="cstrike\custom\!\resource\clientscheme.res" checksum="5BB266E2" original="F42688A5" size="42896"/>
 	<archive filename="cstrike\custom\!\resource\GameMenu.res" checksum="6C7109E9" original="5B9E2C04" size="3072"/>
-	<archive filename="cstrike\custom\!\sound\ui\gamestartup01.mp3" checksum="1E02FD2F" original="7BF80A01" size="9921221"/>
-	<archive filename="cstrike\custom\!\sound\ui\gamestartup02.mp3" checksum="8FB54BCF" original="3A708857" size="7106395"/>
-	<archive filename="cstrike\custom\!\sound\ui\gamestartup03.mp3" checksum="8FD1A23A" original="058BA50C" size="8746756"/>
 	<archive filename="cstrike\custom\zloy.pl.ua\materials\console\background01.vmt" checksum="ACB5DBE8" original="C92A6FF4" size="270"/>
 	<archive filename="cstrike\custom\zloy.pl.ua\materials\console\background01.vtf" checksum="D5407EAC" original="AA99FFC9" size="1048720"/>
 	<archive filename="cstrike\custom\zloy.pl.ua\materials\console\background01_widescreen.vmt" checksum="F1192894" original="533503A7" size="281"/>
@@ -581,10 +578,6 @@
 	<archive filename="platform\servers\serverbrowser_tchinese.txt" checksum="53DC0865" original="4C125BCF" size="50664"/>
 	<archive filename="platform\servers\serverbrowser_thai.txt" checksum="BB0DECB7" original="FE5DD102" size="58610"/>
 	<archive filename="platform\servers\serverbrowser_ukrainian.txt" checksum="3664BD95" original="6781202E" size="58682"/>
-	<archive filename="README!.txt" checksum="C4247D1A" original="506F451F" size="273"/>
-	<archive filename="rev.ini" checksum="7210DBD2" original="E70E8402" size="551"/>
-	<archive filename="rev32.ini" checksum="51EDEBA9" original="9288464E" size="545"/>
-	<archive filename="rev64.ini" checksum="7210DBD2" original="E70E8402" size="551"/>
 	<archive filename="srcds_win64.exe" checksum="76D35F6E" original="6B8627A7" size="221280"/>
 	<archive filename="Steam\steam.dll" checksum="7FA9DC18" original="8005DC94" size="372816"/>
 	<archive filename="Steam\Steam2.dll" checksum="1C4C733E" original="05FAFBD2" size="2882984"/>
